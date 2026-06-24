@@ -1,0 +1,9 @@
+../Core/Src/led_driver.c:13:5:LED_init	1
+../Core/Src/led_driver.c:31:5:LED_start	2
+../Core/Src/led_driver.c:43:5:LED_stop	1
+../Core/Src/led_driver.c:50:5:LED_set_pattern_num	8
+../Core/Src/led_driver.c:98:5:LED_set_pattern_bit	5
+../Core/Src/led_driver.c:122:5:LED_set_interval	3
+../Core/Src/led_driver.c:134:5:LED_get_interval	1
+../Core/Src/led_driver.c:139:5:LED_get_status	1
+../Core/Src/led_driver.c:144:6:LED_main	7
