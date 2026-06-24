@@ -481,3 +481,5 @@ if(current_bit >= pattern_size)
 }
 ```
 ビット読み取り位置がビットパターンのサイズを超過
+
+test
